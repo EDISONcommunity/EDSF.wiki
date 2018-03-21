@@ -1,5 +1,7 @@
 Welcome to the EDSF wiki!
 
+# EDISON Community work area and discussions
+
 This github project and wiki are created to enable wide community support and contribution to the future development of the EDISON Data Science Framework (EDSF) initially created in the EU funded EDISON project (2015-2017).
 
 The EDSF release 2 was published on 7 July 2017 as a final deliverable of the project. Since that time the EDSF has undergone validation and practical implementation in a number of organisations and education and training courses. Significant experience and multiple feedbacks have been collected.
