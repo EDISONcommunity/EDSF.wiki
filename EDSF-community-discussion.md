@@ -13,7 +13,7 @@ The University of Amsterdam (UvA) team, initial EDSF developer, will work as an 
 
 Participation in this EDISON/EDSF initiative and Open Source project is open to any party who can contribute with the framework development, implementation, promotion and sponsoring or funding.
 
-The coontent of the wiki will grow with the time integration EDISON project legacy and the DataSciencePro community portal  in particular [https://www.datasciencepro.eu/](https://www.datasciencepro.eu/) 
+The coontent of the wiki will grow with the time and will integration the EDISON project legacy including the DataSciencePro community portal [https://www.datasciencepro.eu/](https://www.datasciencepro.eu/) 
 
 Project overview slide deck: 
 EDISON Project value contribution and legacy [http://www.uazone.org/demch/presentations/edson2017-10-slides-deck-v03-extended.pdf](http://www.uazone.org/demch/presentations/edson2017-10-slides-deck-v03-extended.pdf)
