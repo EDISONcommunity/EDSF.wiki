@@ -10,6 +10,8 @@ Project overview slide deck: EDISON Project value contribution and legacy http:/
 
 EDISON initiative is community initiative that involves developers and adopters of the EDISON Data Science Framework (EDSF) that has been developed by the EDISON project and widely adopted and recognised worldwide with the purpose to continue maintenance and further development of EDSF.
 
+The EDSF github project  [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) will support EDSF development and integrate community contribution.
+
 # EDSF maintenance and development
 
 The EDSF release 2 was published on 7 July 2017 as a final deliverable of the project. Since that time the EDSF has undergone validation and practical implementation in a number of organisations and education and training courses. Significant experience and multiple feedbacks have been collected.
