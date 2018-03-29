@@ -1,0 +1,43 @@
+Welcome to the EDSF wiki!
+
+# EDISON Community work area and discussions
+
+This github project and wiki are created to enable wide community support and contribution to the future development of the EDISON Data Science Framework (EDSF) initially created in the EU funded EDISON project (2015-2017).
+
+Project overview slide deck: EDISON Project value contribution and legacy http://www.uazone.org/demch/presentations/edson2017-10-slides-deck-v03-extended.pdf
+
+# EDISON Initiative
+
+EDISON initiative is community initiative that involves developers and adopters of the EDISON Data Science Framework (EDSF) that has been developed by the EDISON project and widely adopted and recognised worldwide with the purpose to continue maintenance and further development of EDSF.
+
+The EDSF github project  [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) will support EDSF development and integrate community contribution.
+
+# EDSF maintenance and development
+
+The EDSF release 2 was published on 7 July 2017 as a final deliverable of the project. Since that time the EDSF has undergone validation and practical implementation in a number of organisations and education and training courses. Significant experience and multiple feedbacks have been collected.
+
+There are multiple requests to further develop the framework, including establishing the compliance assessment.
+
+This community supported initiative will target to response to such requests and community expectations. The github project will serve as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
+
+The University of Amsterdam (UvA) team, initial EDSF developer, will work as an interim coordinator and faciltator with th eview to create the community delegated coordination group that will oversee wider EDSF development and implementation.
+
+Participation in this EDISON/EDSF initiative and Open Source project is open to any party who can contribute with the framework development, implementation, promotion and sponsoring or funding.
+
+The content of the wiki will grow with the time and will integration the EDISON project legacy including the DataSciencePro community portal https://www.datasciencepro.eu/
+
+# Call for comments and contribution next EDSF Release 3
+
+Deadline for comments and contribution 30 April 2018
+
+Target time for publication EDSF Release 3 documents – 30 June 2018
+
+Submitting comments:
+
+Mailing list - edison-net@list.uva.nl 
+
+Github wiki - EDISON Community work area and discussions - https://github.com/EDISONcommunity/EDSF/wiki/EDSFhome 
+
+# Call for sponsorship 
+
+Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of May-June-July 2018 (contact Yuri Demchenko y.demchenko@uva.nl)
