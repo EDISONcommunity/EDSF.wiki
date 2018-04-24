@@ -28,9 +28,9 @@ The content of the wiki will grow with the time and will integration the EDISON 
 
 # Call for comments and contribution next EDSF Release 3
 
-Deadline for comments and contribution 30 April 2018
+Deadline for comments and contribution 30 MAy 2018
 
-Target time for publication EDSF Release 3 documents – 30 June 2018
+Target time for publication EDSF Release 3 documents – 15 July 2018
 
 Submitting comments:
 
@@ -40,4 +40,4 @@ Github wiki - EDISON Community work area and discussions - https://github.com/ED
 
 # Call for sponsorship 
 
-Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of May-June-July 2018 (contact Yuri Demchenko y.demchenko@uva.nl)
+Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of June-July 2018 (contact Yuri Demchenko y.demchenko@uva.nl)
