@@ -32,6 +32,8 @@ Deadline for comments and contribution 30 May 2018
 
 Target time for publication EDSF Release 3 documents – 15 July 2018
 
+Release 2 documents https://github.com/EDISONcommunity/EDSF/
+
 Submitting comments:
 
 Mailing list - edison-net@list.uva.nl 
