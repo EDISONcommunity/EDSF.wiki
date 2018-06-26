@@ -47,14 +47,12 @@ All accepted papers will be published by the IEEE. All presented papers will be 
 
 ## Organizers
 
-Tomasz Wiktorski, University of Stavanger, Norway
-
-(tomasz.wiktorski @uis.no)
+Tomasz Wiktorski, University of Stavanger, Norway (tomasz.wiktorski @uis.no)
 
 Yuri Demchenko, University of Amsterdam, The Netherlands
-(y.demchenko@uva.nl)
+(y.demchenko @uva.nl)
 
-Steve Brewer, Southampton University, UK (S.Brewer@soton.ac.uk)
+Steve Brewer, Southampton University, UK (S.Brewer @soton.ac.uk)
 
 ## Program Committee
 
