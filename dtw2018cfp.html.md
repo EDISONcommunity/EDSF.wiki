@@ -29,7 +29,9 @@ The workshop invites papers discussing topics related to teaching methods, platf
 ## Important Dates
 
 Paper submission: 31 July  2018
+
 Notification of acceptance: 7 September, 2018
+
 Camera-ready version: 22 September  2018 (please check main CloudCom 2018 website)
 
 ## Submissions
