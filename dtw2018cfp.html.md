@@ -48,19 +48,30 @@ All accepted papers will be published by the IEEE. All presented papers will be 
 ## Organizers
 
 Tomasz Wiktorski, University of Stavanger, Norway
+
 (tomasz.wiktorski @uis.no)
+
 Yuri Demchenko, University of Amsterdam, The Netherlands
 (y.demchenko@uva.nl)
+
 Steve Brewer, Southampton University, UK (S.Brewer@soton.ac.uk)
 
 ## Program Committee
 
 Thomas J. Hacker, Purdue University, USA
+
 Gregory Rodgers, AMD Research, USA
+
 Bikash Agrawal, DNV-GL, Norway
+
 Chunming Rong, University of Stavanger, Norway
+
 Martin Gilje Jaatun, SINTEF, Norway
+
 Aleksandra Krolak, Lodz University of Technology, Poland
+
 Wouter Los, University of Amsterdam, Netherlands
+
 Andrea Manieri Engineering, Italy
+
 Gianluca Reali, Perugia University, Italy
