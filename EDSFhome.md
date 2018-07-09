@@ -4,7 +4,7 @@ Welcome to the EDSF wiki!
 
 This github project and wiki are created to enable wide community support and contribution to the future development of the EDISON Data Science Framework (EDSF) initially created in the EU funded EDISON project (2015-2017).
 
-Project overview slide deck: EDISON Project value contribution and legacy http://www.uazone.org/demch/presentations/edson2017-10-slides-deck-v03-extended.pdf
+Project overview slide deck: EDISON Project value contribution and legacy http://www.uazone.org/demch/presentations/edison2018-04-slides-deck-v04.pdf
 
 # EDISON Initiative
 
