@@ -25,3 +25,9 @@ and EDSF wiki
 https://github.com/EDISONcommunity/EDSF/wiki/EDSFhome
 
 There is no formal registration, please send email to me <y.demchenko@uva.nl> if you intend to attend and optionally your suggestions on contribution.
+
+Sponsoring projects:
+
+MATES - Maritime Alliance for fostering the European Blue economy through a Marine Technology Skilling Strategy
+Project web page: http://www.projectmates.eu/
+ENVRIplus - Supporting environmental research with integrated solutions http://www.envriplus.eu/
