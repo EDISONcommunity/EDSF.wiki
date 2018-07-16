@@ -30,4 +30,5 @@ Sponsoring projects:
 
 MATES - Maritime Alliance for fostering the European Blue economy through a Marine Technology Skilling Strategy
 Project web page: http://www.projectmates.eu/
+
 ENVRIplus - Supporting environmental research with integrated solutions http://www.envriplus.eu/
