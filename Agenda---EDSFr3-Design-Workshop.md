@@ -1,6 +1,8 @@
 EDSF Release 3 Design Workshop
 
-18-19 July 2018, Science Park Amsterdam
+18-19 July 2018
+
+Location: Science Park 904, 1098XH, Amsterdam
 
 Agenda
 
