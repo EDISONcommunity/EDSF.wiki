@@ -4,7 +4,7 @@ UvA, Science Park 904 Amsterdam
 
 The workshop will start at 11:00 on the first day and finish 17:00 second day.
 
-The exact agenda and co-organising parties will be announced next week.
+Provisional agenda is available [here](https://github.com/EDISONcommunity/EDSF/wiki/Agenda---EDSFr3-Design-Workshop).
 
 The following timeline for the EDSF Release 3 is set to allow wider contribution:
 
