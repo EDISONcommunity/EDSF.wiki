@@ -1,6 +1,7 @@
 # 2018 Data Teaching Workshop – 5th Workshop on Curricula and Teaching Methods in Cloud Computing, Big Data, and Data Science
 
 ## as part of IEEE CloudCom 2018 (http://2018.cloudcom.org/), 10-13 December 2018, Cyprus
+https://github.com/EDISONcommunity/EDSF/wiki/DTW2018-Data-Teaching-Workshop-10-Dec-2018,-Cyprus
 
 ## Scope
 The emergence of Data Science technologies that combine Cloud Computing, Big Data and Data Analytics technologies as specialized fields in computing is motivating development of new teaching methods in course design  to provide education in the techniques and technologies needed to extract knowledge from large datasets in virtualized environment. In current literature there is a lack of well-articulated learning resource for beginners that would integrate administrative, programing, and algorithm design aspects of related domains. We believe it is important to allow students, researchers, and professionals to understand cross-domain aspects of these challenges before they embark on further exploration of these fields.
@@ -9,7 +10,7 @@ The workshop will be organizationally sponsored by the EDISON Initiative support
 
 We plan to accept a small number of high-quality contributions for presentation during the workshop. At the end of the workshop, a forum discussion is planned to debate on future directions of curricula and teaching methods in Data Science, Big Data, and Cloud Computing
 
-More information on workshop website:  [available after acceptance decision].
+More information on workshop website:  https://github.com/EDISONcommunity/EDSF/wiki/DTW2018-Data-Teaching-Workshop-10-Dec-2018,-Cyprus
 
 ## Topics
 
@@ -28,11 +29,11 @@ The workshop invites papers discussing topics related to teaching methods, platf
 
 ## Important Dates
 
-Paper submission: 31 July  2018
+Paper submission: 3 Sept  2018
 
-Notification of acceptance: 7 September, 2018
+Notification of acceptance: 17 September, 2018
 
-Camera-ready version: 22 September  2018 (please check main CloudCom 2018 website)
+Camera-ready version: 29 September  2018 (please check main CloudCom 2018 website)
 
 ## Submissions
 
