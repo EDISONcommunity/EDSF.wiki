@@ -31,7 +31,8 @@ Sponsoring projects:
 MATES - Maritime Alliance for fostering the European Blue economy through a Marine Technology Skilling Strategy
 Project web page: http://www.projectmates.eu/
 
-![](https://projectmates.eu/wp-content/uploads/2018/04/mates-logo-white-blue@2x-1.png)
+<img src="https://github.com/EDISONcommunity/EDSF/blob/master/edsfweb.github.io/images/MatesMasterLogo_COL.JPG" 
+width="300">
 
 ENVRIplus - Supporting environmental research with integrated solutions http://www.envriplus.eu/ 
 
