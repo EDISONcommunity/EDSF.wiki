@@ -28,7 +28,7 @@ The content of the wiki will grow with the time and will integration the EDISON 
 
 # Call for comments and contribution to new EDSF Release 3 (pre-Release 3 published 7 September 2018)
 
-The EDSF pre-Release 3 provided update of the **four EDSF major documents** and is the result of the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
+The EDSF pre-Release 3 provides update of the **four EDSF major documents** and is the result of the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
 
 Special request for new EDSF document on EDSF Guidelines and case studies which was recommended at the EDSF Design workshop.
 
