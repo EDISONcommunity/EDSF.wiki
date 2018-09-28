@@ -18,7 +18,7 @@ The EDSF release 2 was published on 7 July 2017 as a final deliverable of the pr
 
 There are multiple requests to further develop the framework, including establishing the compliance assessment.
 
-This community supported initiative will target to response to such requests and community expectations. The github project will serve as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
+The community supported initiative will target to response to such requests and community expectations. The github project will serve as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
 
 The University of Amsterdam (UvA) team, initial EDSF developer, will work as an interim coordinator and faciltator with th eview to create the community delegated coordination group that will oversee wider EDSF development and implementation.
 
@@ -26,17 +26,17 @@ Participation in this EDISON/EDSF initiative and Open Source project is open to 
 
 The content of the wiki will grow with the time and will integration the EDISON project legacy including the DataSciencePro community portal https://www.datasciencepro.eu/
 
-# Call for comments and contribution next EDSF Release 3
+# Call for comments and contribution to new EDSF Release 3 (pre-Release 3 published 7 September 2018)
 
-Deadline for comments and contribution 31 June 2018
+The EDSF pre-Release 3 provided update of the **four EDSF major documents** and is the result of the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
 
-Publication EDSF Pre-Release 3 – 3 September 2018
+Special request for new EDSF document on EDSF Guidelines and case studies which was recommended at the EDSF Design workshop.
 
-Public comments period EDSF Pre-Release 3 - September 2018
+Deadline for comments and contribution 30 December 2018 (preliminary)
 
-Target time for publication EDSF Release 3 – 31 October 2018
+Target time for publication EDSF Release 3 – 15 December 2018
 
-Release 2 documents https://github.com/EDISONcommunity/EDSF/
+Pre-Release 3 documents https://github.com/EDISONcommunity/EDSF/
 
 Submitting comments:
 
@@ -46,4 +46,4 @@ Github wiki - EDISON Community work area and discussions - https://github.com/ED
 
 # Call for sponsorship 
 
-Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of July and September 2018 (contact Yuri Demchenko y.demchenko@uva.nl)
+Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of October - December 2018 (contact Yuri Demchenko y.demchenko@uva.nl). Meetings can be combined with the EDSF training and Data Science skills and capacity building workshop at the sponsoring organisation location.
