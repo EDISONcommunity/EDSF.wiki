@@ -8,37 +8,39 @@ Project overview slide deck: EDISON Project value contribution and legacy http:/
 
 EDSF Release 3 documents: Data Science Competence Framework, Body of Knowledge, Model Curriculum, Professional Profiles https://github.com/EDISONcommunity/EDSF/
 
+EDSF is published under CC BY Open Source License: Free use for any purposes with correctly attributed origin and developers.  
+
 # EDISON Initiative
 
 EDISON initiative is community initiative that involves developers and adopters of the EDISON Data Science Framework (EDSF) that has been developed by the EDISON project and widely adopted and recognised worldwide with the purpose to continue maintenance and further development of EDSF.
 
-The EDSF github project  [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) will support EDSF development and integrate community contribution.
+The University of Amsterdam (UvA) team, initial EDSF developer, will work as an interim coordinator and faciltator with the view to create the community delegated coordination group that will oversee wider EDSF development and implementation.
+
+Participation in the EDISON/EDSF initiative and Open Source project is open to any party who can contribute with the framework development, implementation, promotion and sponsoring or funding.
+
+The github project [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) serves as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
+
+The content of the wiki will grow with the time and will integrate the EDISON project legacy including the DataSciencePro community portal https://www.datasciencepro.eu/
 
 # EDSF maintenance and development
 
-The EDSF release 2 was published on 7 July 2017 as a final deliverable of the project. Since that time the EDSF has undergone validation and practical implementation in a number of organisations and education and training courses. Significant experience and multiple feedbacks have been collected.
+The EDSF release 2 was published on 7 July 2017 as a final deliverable of the EDISON project. Since that time the EDSF has undergone validation and practical implementation in a number of organisations and education and training courses. Significant experience and multiple feedbacks have been collected.
 
-There are multiple requests to further develop the framework, including establishing the compliance assessment.
+New EDSF Release 3 was published on 31 December 2018 and can be referred to as "EDSF Release 3" or "EDSF2018".
+The EDSF Release 3 is available from the EDSF project root as current working version https://github.com/EDISONcommunity/EDSF
 
-The community supported initiative will target to response to such requests and community expectations. The github project will serve as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
+# Further development and Call for contribution 
 
-The University of Amsterdam (UvA) team, initial EDSF developer, will work as an interim coordinator and faciltator with th eview to create the community delegated coordination group that will oversee wider EDSF development and implementation.
+The EDSF Release 3 was discussed and comments and contributions reviewed during the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
 
-Participation in this EDISON/EDSF initiative and Open Source project is open to any party who can contribute with the framework development, implementation, promotion and sponsoring or funding.
+The workshop has identified and recommended to create a new EDSF document on EDSF Use cases and Guidelines document. This document will be included as Part 3 in the EDSF Release 4 (2019).
 
-The content of the wiki will grow with the time and will integration the EDISON project legacy including the DataSciencePro community portal https://www.datasciencepro.eu/
+EDSF community will called for contribution to the next EDSF Release 4 (2019). Deadline for contribution will be multi-stage with continuous integration:
+30 April 2019 (first set of use cases, API specification) with target date for producing first draft in June 2019
+30 July 2019 (additional use cases)
+30 September 2019 (final set of usecase, guidelines and applications)
 
-# Call for comments and contribution to new EDSF Release 3 (pre-Release 3 published 7 September 2018)
-
-The EDSF pre-Release 3 provides update of the **four EDSF major documents** and is the result of the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
-
-Special request for new EDSF document on EDSF Guidelines and case studies which was recommended at the EDSF Design workshop.
-
-Deadline for comments and contribution 30 December 2018 (preliminary)
-
-Target time for publication EDSF Release 3 – 15 December 2018
-
-Pre-Release 3 documents https://github.com/EDISONcommunity/EDSF/
+Target time for publication EDSF Release 4 – 15 December 2019
 
 Submitting comments:
 
@@ -48,4 +50,5 @@ Github wiki - EDISON Community work area and discussions - https://github.com/ED
 
 # Call for sponsorship 
 
-Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of October - December 2018 (contact Yuri Demchenko y.demchenko@uva.nl). Meetings can be combined with the EDSF training and Data Science skills and capacity building workshop at the sponsoring organisation location.
+Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of April - October 2019 (contact Yuri Demchenko y.demchenko@uva.nl). 
+Meetings can be combined with the EDSF training and Data Science skills and capacity building workshop at the sponsoring organisation location.
