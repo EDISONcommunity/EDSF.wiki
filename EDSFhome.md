@@ -7,9 +7,13 @@ This github project and wiki are created to enable wide community support and co
 Project overview slide deck: EDISON Project value contribution and legacy http://www.uazone.org/demch/presentations/edison2018-12-slides-deck-v05.pdf
 
 EDSF Release 3 documents (current) parts https://github.com/EDISONcommunity/EDSF/ 
+
 Part 1 - Data Science Competence Framework (CF-DS) 
+
 Part 2 - Data Science Body of Knowledge (DS-BoK)
+
 Part 3 - Data Science Model Curriculum (MC-DS) 
+
 Part 4 - Data Science Professional Profiles (DSPP)
 
 EDSF is published under CC BY Open Source License: Free use for any purposes with correctly attributed origin and developers.  
