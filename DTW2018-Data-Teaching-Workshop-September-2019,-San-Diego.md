@@ -1,6 +1,6 @@
 # 2018 Data Teaching Workshop – 5th Workshop on Curricula and Teaching Methods in Cloud Computing, Big Data, and Data Science
 
-## as part of IEEE CloudCom 2018 (http://2018.cloudcom.org/), 10-13 December 2018, Cyprus
+## as part of 15th eScience Conference  (https://escience2019.sdsc.edu/), September 24 – 27, 2019, San Diego, California, USA
 https://github.com/EDISONcommunity/EDSF/wiki/DTW2018-Data-Teaching-Workshop-10-Dec-2018,-Cyprus
 
 ## Scope
