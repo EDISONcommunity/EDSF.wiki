@@ -29,16 +29,16 @@ The workshop invites papers discussing topics related to teaching methods, platf
 
 ## Important Dates
 
-Paper submission: 3 Sept  2018
+Paper submission: 3 June  2019
 
-Notification of acceptance: 17 September, 2018
+Notification of acceptance: 17 June, 2019
 
-Camera-ready version: 29 September  2018 (please check main CloudCom 2018 website)
+Camera-ready version: 29 June 2019 (please check main eScience 2019 website)
 
 ## Submissions
 
 Submissions are accepted on EasyChair: 	
-https://easychair.org/conferences/?conf=dtw2018 (open since 1 July 2018)
+https://easychair.org/conferences/?conf=dtw2019 (open since 1 May 2019)
 
 Authors are invited to submit papers containing unpublished, original work (not under review elsewhere) of up to 6 pages of double column text using single spaced 10 point size on 8.5 x 11 inch pages, as per IEEE 8.5 x 11 manuscript guidelines. It might be possible to purchase additional pages from conference organizers (see details on the conference website). Templates are available from: http://www.ieee.org/conferences_events/conferences/publishing/templates.html.
 
@@ -50,8 +50,7 @@ All accepted papers will be published by the IEEE. All presented papers will be 
 
 Tomasz Wiktorski, University of Stavanger, Norway (tomasz.wiktorski @uis.no)
 
-Yuri Demchenko, University of Amsterdam, The Netherlands
-(y.demchenko @uva.nl)
+Yuri Demchenko, University of Amsterdam, The Netherlands (y.demchenko @uva.nl)
 
 Steve Brewer, Southampton University, UK (S.Brewer @soton.ac.uk)
 
