@@ -2,6 +2,7 @@
 
 ## as part of 15th eScience Conference  (https://escience2019.sdsc.edu/), September 24 – 27, 2019, San Diego, California, USA
 https://github.com/EDISONcommunity/EDSF/wiki/DTW2019-Data-Teaching-Workshop-September-2019%2C-San-Diego/
+http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=89875
 
 ## Scope
 The emergence of Data Science technologies that combine Cloud Computing, Big Data and Data Analytics technologies as specialized fields in computing is motivating development of new teaching methods in course design  to provide education in the techniques and technologies needed to extract knowledge from large datasets in virtualized environment. In current literature there is a lack of well-articulated learning resource for beginners that would integrate administrative, programing, and algorithm design aspects of related domains. We believe it is important to allow students, researchers, and professionals to understand cross-domain aspects of these challenges before they embark on further exploration of these fields.
