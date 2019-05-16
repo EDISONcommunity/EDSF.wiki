@@ -2,6 +2,7 @@
 
 ## as part of 15th eScience Conference  (https://escience2019.sdsc.edu/), September 24 – 27, 2019, San Diego, California, USA
 https://github.com/EDISONcommunity/EDSF/wiki/DTW2019-Data-Teaching-Workshop-September-2019%2C-San-Diego/
+
 http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=89875
 
 ## Scope
