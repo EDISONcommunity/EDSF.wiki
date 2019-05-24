@@ -5,6 +5,8 @@ https://github.com/EDISONcommunity/EDSF/wiki/DTW2019-Data-Teaching-Workshop-Sept
 
 http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=89875
 
+Paper submission: 15 June  2019
+
 ## Scope
 The emergence of Data Science technologies that combine Cloud Computing, Big Data and Data Analytics technologies as specialized fields in computing is motivating development of new teaching methods in course design  to provide education in the techniques and technologies needed to extract knowledge from large datasets in virtualized environment. In current literature there is a lack of well-articulated learning resource for beginners that would integrate administrative, programing, and algorithm design aspects of related domains. We believe it is important to allow students, researchers, and professionals to understand cross-domain aspects of these challenges before they embark on further exploration of these fields.
 
@@ -31,9 +33,9 @@ The workshop invites papers discussing topics related to teaching methods, platf
 
 ## Important Dates
 
-Paper submission: 3 June  2019
+Paper submission: 15 June  2019
 
-Notification of acceptance: 17 June, 2019
+Notification of acceptance: 7 July, 2019
 
 Camera-ready version: 29 June 2019 (please check main eScience 2019 website)
 
