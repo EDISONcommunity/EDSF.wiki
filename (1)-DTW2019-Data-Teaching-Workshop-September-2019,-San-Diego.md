@@ -33,7 +33,7 @@ The workshop invites papers discussing topics related to teaching methods, platf
 
 ## Important Dates
 
-Paper submission: 5 June  2019
+Paper submission: 5 July  2019
 
 Notification of acceptance: 17 July, 2019
 
