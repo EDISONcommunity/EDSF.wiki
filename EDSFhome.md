@@ -45,7 +45,7 @@ The workshop has identified and recommended to create a new EDSF document on EDS
 
 EDSF community is called for contribution to the next EDSF Release 4 (2019). Deadline for contribution will be multi-stage with continuous integration:
 
-30 Septembr 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in November 2019
+30 September 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in November 2019
 
 EDSF Release 4 Design workshop - 19 or 20 November 2019 (UvA, Amsterdam)
 
