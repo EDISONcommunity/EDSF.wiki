@@ -4,7 +4,7 @@ Welcome to the EDSF wiki!
 
 This github project and wiki are created to enable wide community support and contribution to the future development of the EDISON Data Science Framework (EDSF) initially created in the EU funded EDISON project (2015-2017).
 
-Project overview slide deck: EDISON Project value contribution and legacy http://www.uazone.org/demch/presentations/edison2018-12-slides-deck-v05.pdf
+Project overview slide deck: EDISON Project value contribution and legacy http://www.uazone.org/demch/presentations/edison2019-07-slides-deck-v06.pdf
 
 EDSF Release 3 documents (current) parts https://github.com/EDISONcommunity/EDSF/ 
 
@@ -20,7 +20,7 @@ EDSF is published under CC BY Open Source License: Free use for any purposes wit
 
 # EDISON Initiative
 
-EDISON initiative is community initiative that involves developers and adopters of the EDISON Data Science Framework (EDSF) that has been developed by the EDISON project and widely adopted and recognised worldwide with the purpose to continue maintenance and further development of EDSF.
+EDISON initiative is a community initiative that involves developers and adopters of the EDISON Data Science Framework (EDSF) that has been developed by the EDISON project and widely adopted and recognised worldwide with the purpose to continue maintenance and further development of EDSF.
 
 The University of Amsterdam (UvA) team, initial EDSF developer, will work as an interim coordinator and faciltator with the view to create the community delegated coordination group that will oversee wider EDSF development and implementation.
 
@@ -28,7 +28,7 @@ Participation in the EDISON/EDSF initiative and Open Source project is open to a
 
 The github project [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) serves as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
 
-The content of the wiki will grow with the time and will integrate the EDISON project legacy including the DataSciencePro community portal https://www.datasciencepro.eu/
+The content of the wiki will grow with the time and will integrate the EDISON project legacy including the old EDISON Project website https://edison-project.net/ and the DataSciencePro community portal https://www.datasciencepro.eu/
 
 # EDSF maintenance and development
 
@@ -43,19 +43,14 @@ The EDSF Release 3 was discussed and comments and contributions reviewed during 
 
 The workshop has identified and recommended to create a new EDSF document on EDSF Use cases and Guidelines document. This document will be included as Part 5 in the EDSF Release 4 (2019).
 
-EDSF community will called for contribution to the next EDSF Release 4 (2019). Deadline for contribution will be multi-stage with continuous integration:
+EDSF community is called for contribution to the next EDSF Release 4 (2019). Deadline for contribution will be multi-stage with continuous integration:
 
-30 May 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in June 2019
+30 Septembr 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in November 2019
 
-30 July 2019 (additional use cases)
-
-30 September 2019 (final set of usecase, guidelines and applications)
+EDSF Release 4 Design workshop - 19 or 20 November 2019 (UvA, Amsterdam)
 
 Target time for publication EDSF Release 4 – 15 December 2019
 
-# EDSF Release 4 Design Workshop in July 2019 
-
-Like last year, the EDSF Release 4 Design Workshop is planned for July 2019  - provisional dates in week 4-12 July 2019, or week 22-26 July 2019 (TBC)
 
 ## Submitting comments:
 
@@ -65,5 +60,5 @@ Github wiki - EDISON Community work area and discussions - https://github.com/ED
 
 # Call for sponsorship 
 
-Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of April - October 2019 (contact Yuri Demchenko y.demchenko@uva.nl). 
+Sponsorship is solicited to support editorial group work and 1-2 face-to-face meetings in period of April - November 2019 (contact Yuri Demchenko y.demchenko@uva.nl). 
 Meetings can be combined with the EDSF training and Data Science skills and capacity building workshop at the sponsoring organisation location.
