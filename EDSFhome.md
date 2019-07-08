@@ -28,7 +28,7 @@ Participation in the EDISON/EDSF initiative and Open Source project is open to a
 
 The github project [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) serves as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
 
-The content of the wiki will grow with the time and will integrate the EDISON project legacy including the old EDISON Project website https://edison-project.net/ and the DataSciencePro community portal https://www.datasciencepro.eu/
+The content of the wiki will grow with the time and will integrate the EDISON project legacy including the old EDISON Project website http://edison-project.net/ and the DataSciencePro community portal https://www.datasciencepro.eu/
 
 # EDSF maintenance and development
 
