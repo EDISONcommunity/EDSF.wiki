@@ -1,5 +1,5 @@
-#EDSF Release 4 Design Workshop in July 2019
+#EDSF Release 4 Design Workshop - Tentatively 18 or 20 November 2019, Amsterdam
 
-Like last year, the EDSF Release 4 Design Workshop is planned for July 2019 - provisional dates in week 4-12 July 2019, or week 22-26 July 2019 
+The EDSF Release 4 Design Workshop is planned for November 2019 to review recent contributions and updates since release 3. 
 
-Details and dates will be annpunced soon.
+Details and dates will be announced soon.
