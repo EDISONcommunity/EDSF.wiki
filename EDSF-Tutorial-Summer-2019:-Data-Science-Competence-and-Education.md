@@ -6,4 +6,5 @@ http://hpcs2019.cisedu.info/4-program/tutorials-hpcs2019
 
 ICDATA2019 Tutorial: Developing Data Science and Analytics related competences and professional skills: Practical recommendations to Data Science job seekers, educator and team managers, 30 July 2019, Las Vegas  https://icdatascience.org/tutorials/ 
 
-
+Link to Tutorial materials
+https://github.com/EDISONcommunity/EDSF/tree/master/EDSFcurriculaDesign/Presentations_EDSF_Workshop2019
