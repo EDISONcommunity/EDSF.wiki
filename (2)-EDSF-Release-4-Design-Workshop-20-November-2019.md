@@ -30,7 +30,7 @@ Location: room C3.163, Science Park 904, 1098XH, Amsterdam
 
 13:00-13:45  Lunch (+ working discussions)
 
-13:45 16:30 Working session 1
+13:45 16:30 Working session 2
 
 4. Proposed extensions and respond to comments
 * Walk through current EDSF Part 1 - Part 4 
