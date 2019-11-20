@@ -7,7 +7,7 @@ Editable versions are places in individual directories.
 
 Draft Agenda 
 
-19 July 2019
+20 November 2019
 
 Location: room C3.163, Science Park 904, 1098XH, Amsterdam
 
