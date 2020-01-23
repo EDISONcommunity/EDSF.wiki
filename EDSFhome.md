@@ -28,7 +28,7 @@ Participation in the EDISON/EDSF initiative and Open Source project is open to a
 
 The github project [https://github.com/EDISONcommunity/EDSF/](https://github.com/EDISONcommunity/EDSF/) serves as a hub for all future activities on the EDSF development, call for contribution and search for new funding and/or sponsorship.
 
-The content of the wiki will grow with the time and will integrate the EDISON project legacy including the old EDISON Project website http://edison-project.net/ and the DataSciencePro community portal https://www.datasciencepro.eu/
+The content of the wiki will grow with the time and will integrate the EDISON project legacy information under new EDISON Project website/domain http://edison-project.net/
 
 # EDSF maintenance and development
 
@@ -37,19 +37,21 @@ The EDSF release 2 was published on 7 July 2017 as a final deliverable of the ED
 New EDSF Release 3 was published on 31 December 2018 and can be referred to as "EDSF Release 3" or "EDSF2018".
 The EDSF Release 3 is available from the EDSF project root as current working version https://github.com/EDISONcommunity/EDSF
 
+List of EDISON related publications is available here http://www.uazone.org/demch/academic/papers-edu.html
+
 # Further development and Call for contribution 
 
 The EDSF Release 3 was discussed and comments and contributions reviewed during the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
 
 The workshop has identified and recommended to create a new EDSF document on EDSF Use cases and Guidelines document. This document will be included as Part 5 in the EDSF Release 4 (2019).
 
-EDSF community is called for contribution to the next EDSF Release 4 (2019). Deadline for contribution will be multi-stage with continuous integration:
+EDSF community is called for contribution to the next EDSF Release 4 (2020). Deadline for contribution will be multi-stage with continuous integration:
 
-30 September 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in November 2019
+30 September 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in December 2019
 
-EDSF Release 4 Design workshop - 19 or 20 November 2019 (UvA, Amsterdam)
+EDSF Release 4 Design workshop - 19 November 2019 (UvA, Amsterdam)
 
-Target time for publication EDSF Release 4 – 15 December 2019
+Target time for publication EDSF Release 4 – January-February 2020
 
 
 ## Submitting comments:
