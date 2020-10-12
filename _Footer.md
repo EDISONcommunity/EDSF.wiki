@@ -1,1 +1,1 @@
-MATES ED2MIT: Education and Training for Data Driven Maritime Industry
+EDISON Community: Supporting and developing the EDISON Data Science Framework (EDSF)
