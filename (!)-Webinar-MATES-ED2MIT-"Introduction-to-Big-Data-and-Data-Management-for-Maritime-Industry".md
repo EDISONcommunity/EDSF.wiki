@@ -33,3 +33,22 @@ Day 4 video recording: Link to be posted overnight after the lecture
 Lecture and supplementary materials are shared via OneDrive shared folder
 https://1drv.ms/u/s!AhcyhbGduoC5hKcmUvTx1z2RBQ51UA?e=qaLFUA
 
+Check for self-study materials and advice on free trial cloud accounts in the folder "cloud-aws-self-study-materials"
+
+## Logistics
+Course format: 4 Sessions of 3 hours, including 2 breaks 15 min
+
+Time 15:00-18:00, online
+
+Webinar information page
+https://github.com/EDISONcommunity/EDSF/wiki/(!)-Webinar-MATES-ED2MIT-%22Introduction-to-Big-Data-and-Data-Management-for-Maritime-Industry%22 
+
+Zoom class and Youtube streaming (optional)
+Youtube Channel (live stream appears at the scheduled time, mind 20 sec delay) https://www.youtube.com/channel/UCj1l09DcKUuV_NPaUmfuGHw 
+
+Course materials are uploaded daily in advance to OneDrive folder
+https://1drv.ms/u/s!AhcyhbGduoC5hKcmUvTx1z2RBQ51UA?e=qaLFUA 
+
+Lectures will be recorded and uploaded after lecture overnight, and updated after processing - approx. 2-3 days 
+
+
