@@ -14,6 +14,8 @@ Day 1 zoom recording (raw, not edited): Download and play in MediaPlayer or othe
 * Big Data algorithms, Hadoop Big Data Platform
 * Cloud based Big Data platforms and Providers
 * Demo and practice: working with cloud services and Hadoop cluster
+Tutorial 02, Part 1 - https://1drv.ms/v/s!AhcyhbGduoC5hKc10FY7yYqTR_qLFA?e=nIhl5T
+Tutorial 02, Part 1 - 
 
 Day 2 video recording: Link to be posted overnight after the lecture
 
