@@ -5,7 +5,10 @@
 * Introduction into Big Data concepts, architecture and technologies, Use cases
 * Discussion: Digitalisation aspects in your organisations
 
-Day 1 video recording: Link to be posted overnight after the lecture
+Day 1 zoom recording (raw, not edited): Download and play in MediaPlayer or other MP4 player 
+* Introduction - https://1drv.ms/v/s!AhcyhbGduoC5hKcvvgGEePszlw96rg?e=S1uiRt
+* Tutorial 01 - https://1drv.ms/v/s!AhcyhbGduoC5hKcw9lyeSfHfIwqyHA?e=qBJgOR
+
 
 ## Day 2 topics
 * Big Data algorithms, Hadoop Big Data Platform
