@@ -6,18 +6,20 @@
 * Discussion: Digitalisation aspects in your organisations
 
 Day 1 zoom recording (raw, not edited): Download and play in MediaPlayer or other MP4 player 
-* Introduction - https://1drv.ms/v/s!AhcyhbGduoC5hKcvvgGEePszlw96rg?e=S1uiRt
-* Tutorial 01 - https://1drv.ms/v/s!AhcyhbGduoC5hKcw9lyeSfHfIwqyHA?e=qBJgOR
+* Introduction - https://1drv.ms/v/s!AhcyhbGduoC5hKcvbw41G7i_lTpx0Q?e=R2uF5y
+* Tutorial 01 - https://1drv.ms/v/s!AhcyhbGduoC5hKcw-sZyaIHDW_Dqsw?e=oCrfik
 
 
-## Day 2 topics
+## Day 2 topics 
 * Big Data algorithms, Hadoop Big Data Platform
 * Cloud based Big Data platforms and Providers
 * Demo and practice: working with cloud services and Hadoop cluster
-Tutorial 02, Part 1 - https://1drv.ms/v/s!AhcyhbGduoC5hKc10FY7yYqTR_qLFA?e=nIhl5T
-Tutorial 02, Part 1 - 
 
-Day 2 video recording: Link to be posted overnight after the lecture
+Day 2 video recording(raw, not edited): Download and play in MediaPlayer or other MP4 player
+* Tutorial 02, Part 1 - https://1drv.ms/v/s!AhcyhbGduoC5hKc10FY7yYqTR_qLFA?e=nIhl5T
+* Tutorial 02, Part 2 - https://1drv.ms/v/s!AhcyhbGduoC5hKc2G8sLynOLi288LA?e=SxmTZY
+* Tutorial 02, Part 3 - https://1drv.ms/v/s!AhcyhbGduoC5hKc3Wm7-uWQ5S1JaOQ?e=8LJ3CY
+
 
 ## Day 3 topics
 * Data Management and Governance, Organisational roles
