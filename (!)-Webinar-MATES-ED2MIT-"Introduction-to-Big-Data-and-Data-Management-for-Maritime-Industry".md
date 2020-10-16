@@ -28,13 +28,22 @@ Day 2 video recording(raw, not edited): Download and play in MediaPlayer or othe
 * Discussion: Data management in your organisations
 
 Day 3 video recording: Link to be posted overnight after the lecture
+* Tutorial 03, Part 1 - https://1drv.ms/v/s!AhcyhbGduoC5hKdFn8Fto4MIN2A5lg?e=tQq6Cs
+* Tutorial 03, Part 2 - https://1drv.ms/v/s!AhcyhbGduoC5hKdDm1aN9sfrkoHfvA?e=GyV5Yb
+* Tutorial 03, Part 3 - https://1drv.ms/v/s!AhcyhbGduoC5hKdETTsQz1tOuNtu8w?e=jy8OZi
 
 ## Day 4 topics
 * Case study: Research Data Management
-* FAIR Data principles, Open Data, Open Science 
+* Research Data Management tasks and approaches
+* Metadata for Discovery, Data Protection
+* Open Data, Open Access, Open Science
+* FAIR Data principles, Data Stewardship 
 * Practice: Data Management Plan 
 
 Day 4 video recording: Link to be posted overnight after the lecture
+* Tutorial 04, Part 1 - https://1drv.ms/v/s!AhcyhbGduoC5hKdJ02qh20kLkKD5oQ?e=HZhKzb
+* Tutorial 04, Part 2 - https://1drv.ms/v/s!AhcyhbGduoC5hKdH64PYvi9hBrSMkw?e=fO3Qdr
+* Tutorial 04, Part 3 - https://1drv.ms/v/s!AhcyhbGduoC5hKdIBQzXenkbKXGpdQ?e=OWimCZ
 
 ### Webinar Materials
 Lecture and supplementary materials are shared via OneDrive shared folder
