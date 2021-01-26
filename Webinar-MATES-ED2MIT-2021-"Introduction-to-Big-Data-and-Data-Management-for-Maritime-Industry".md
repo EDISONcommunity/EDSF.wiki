@@ -31,7 +31,7 @@ Thursday, January 28, 2021: 15:00-18:00pm CET
 
 
 ## Tutorial 4: *Security and Compliance of Big Data platforms, Data protection* 
-Date: Either Friday, January 29, 2021: 15:00-18:00pm CET **or** Thursday, February 4, 2021: 15:00-18:00pm CET.
+Thursday, February 4, 2021: 15:00-18:00pm CET.
 ### Topics 
 
 ### Materials
