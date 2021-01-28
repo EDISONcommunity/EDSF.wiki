@@ -27,8 +27,14 @@ Tuesday, January 26, 2021: 15:00-18:00pm CET
 
 Thursday, January 28, 2021: 15:00-18:00pm CET
 ### Topics
+* Data types and data models
+* SQL databases
+* Distributed systems: CAP theorem, ACID and Base properties
+* NoSQL databases overview
+* Modern cloud databases
 
 ### Materials
+* [Practice](https://drive.google.com/drive/folders/11DGsGFPI4aLP1VMIP2juIektv9GXgxvk?usp=sharing) and [lecture](https://drive.google.com/drive/u/1/folders/1su2P7NqDF24MJKnfMqtREseK4iH5HWxY) material on Google Drive 
 
 
 ## Tutorial 4: *Security and Compliance of Big Data platforms, Data protection* 
