@@ -34,6 +34,7 @@ Thursday, January 28, 2021: 15:00-18:00pm CET
 * Modern cloud databases
 
 ### Materials
+* [Zoom recording](https://surfdrive.surf.nl/files/index.php/s/t5WLTsVcylKkHhh) divided into three parts (raw, not edited): Download and play in MediaPlayer or other MP4 player 
 * [Practice](https://drive.google.com/drive/folders/11DGsGFPI4aLP1VMIP2juIektv9GXgxvk?usp=sharing) and [lecture](https://drive.google.com/drive/u/1/folders/1su2P7NqDF24MJKnfMqtREseK4iH5HWxY) material on Google Drive 
 
 
