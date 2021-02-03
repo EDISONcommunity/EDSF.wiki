@@ -1,6 +1,6 @@
-# Webinar MATES ED2MIT 2021 "Introduction to Big Data and Data Management for Maritime Industry"
+# Webinar MATES ED2MIT 2021 "Introduction to Big Data Analytics for the Maritime Sector"
 
-## Tutorial 1: *Introduction to Big Data Technologies for Data Analytics for the maritime sector* 
+## Tutorial 1: *Big Data Technologies: Introduction, Reference Architecture, Big Data algorithms. Cloud based Big Data storage services* 
 Thursday, January 20, 2021: 15:00-18:00pm CET
 ### Topics
 * Course introduction: MATES project, Industry 4.0 and digitalisation, Digital and data competences and skills 
