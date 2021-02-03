@@ -1,4 +1,4 @@
-# Webinar MATES ED2MIT 2021 "Introduction to Big Data Analytics for the Maritime Sector"
+# MATES ED2MIT Training course "Big Data Infrastructure Technologies for Data Analytics"
 
 ## Tutorial 1: *Big Data Technologies: Introduction, Reference Architecture, Big Data algorithms. Cloud based Big Data storage services* 
 Thursday, January 20, 2021: 15:00-18:00pm CET
