@@ -42,14 +42,14 @@ Thursday, January 28, 2021: 15:00-18:00pm CET
 Thursday, February 4, 2021: 15:00-18:00pm CET.
 ### Topics 
 
-*Big Data and Cloud Security
-*Cloud security models, services, mechanisms
-*Cloud security best practices: AWS and Microsoft Azure
-*Cloud Compliance and (Self-)Assessment
-*Compliance standards, security controls
-*CSA GRC Stack: Governance, Risk Management and Compliance
-*PCI DSS Cloud Computing Guidelines
-*Practice with Big Data and Cloud Compliance
+* Big Data and Cloud Security
+* Cloud security models, services, mechanisms
+* Cloud security best practices: AWS and Microsoft Azure
+* Cloud Compliance and (Self-)Assessment
+* Compliance standards, security controls
+* CSA GRC Stack: Governance, Risk Management and Compliance
+* PCI DSS Cloud Computing Guidelines
+* Practice with Big Data and Cloud Compliance
 
 ### Materials
 * [Zoom recording](https://surfdrive.surf.nl/files/index.php/s/t5WLTsVcylKkHhh): Download and play in MediaPlayer or other MP4 player 
