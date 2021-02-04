@@ -41,10 +41,21 @@ Thursday, January 28, 2021: 15:00-18:00pm CET
 ## Tutorial 4: *Security and Compliance of Big Data platforms, Data protection* 
 Thursday, February 4, 2021: 15:00-18:00pm CET.
 ### Topics 
+*Big Data and Cloud Security
+*Cloud security models, services, mechanisms
+*Cloud security best practices: AWS and Microsoft Azure
+*Cloud Compliance and (Self-)Assessment
+*Compliance standards, security controls
+*CSA GRC Stack: Governance, Risk Management and Compliance
+*PCI DSS Cloud Computing Guidelines
+*Practice with Big Data and Cloud Compliance
 
 ### Materials
+* [Zoom recording](https://surfdrive.surf.nl/files/index.php/s/t5WLTsVcylKkHhh): Download and play in MediaPlayer or other MP4 player 
+* [Practice](https://drive.google.com/drive/folders/1loRxIhcHsN_1Fi_Xd1lZ2AkRvE4Nz51c?usp=sharing) and [lecture](https://drive.google.com/drive/u/1/folders/1su2P7NqDF24MJKnfMqtREseK4iH5HWxY) material on Google Drive 
 
-## Webinar Materials
+## Course Materials
+
 All lecture and supplementary materials are shared via a [shared folder](https://drive.google.com/drive/folders/1su2P7NqDF24MJKnfMqtREseK4iH5HWxY?usp=sharing) on Google Drive. 
 
 
@@ -56,3 +67,4 @@ Time 15:00-18:00, online on Zoom.
 Course materials are uploaded daily in advance to the [shared folder](https://drive.google.com/drive/folders/1su2P7NqDF24MJKnfMqtREseK4iH5HWxY?usp=sharing) on Google Drive.
 
 Lectures will be recorded and uploaded after lecture overnight, and updated after processing - approx. 2-3 days. 
+
