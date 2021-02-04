@@ -41,6 +41,7 @@ Thursday, January 28, 2021: 15:00-18:00pm CET
 ## Tutorial 4: *Security and Compliance of Big Data platforms, Data protection* 
 Thursday, February 4, 2021: 15:00-18:00pm CET.
 ### Topics 
+
 *Big Data and Cloud Security
 *Cloud security models, services, mechanisms
 *Cloud security best practices: AWS and Microsoft Azure
