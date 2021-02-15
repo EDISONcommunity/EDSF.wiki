@@ -1,4 +1,4 @@
-## Tutorial 1: Industrial Data Spaces
+## Tutorial 1: Industrial Data Spaces and European Policy
 Tuesday, February 16, 2021: 15:00-18:00pm CET
 
 ### Topics
@@ -16,7 +16,7 @@ TBA
 ### Materials
 TBA
 
-## Tutorial 3: Case Study: Research Data Management, FAIR data principles. Data Stewardship Data Management Plan (DMP) best practices and recommendations
+## Tutorial 3: Case Study: Research Data Management, FAIR data principles. Data Stewardship. Data Management Plan (DMP) best practices and recommendations
 Tuesday, February 23, 2021: 15:00-18:00pm CET
 
 ### Topics
