@@ -2,7 +2,9 @@
 Tuesday, February 16, 2021: 15:00-18:00pm CET
 
 ### Topics
-TBA
+* Course introduction: MATES project, Industry 4.0, Industry 5.0 and digitalisation in maritime industry 
+* Industrial Data Spaces: Definitions, Use cases
+* European policy on Data Governance, Data Protection, GDPR
 
 ### Materials
 TBA
@@ -11,7 +13,10 @@ TBA
 Thursday, February 18, 2021: 15:00-18:00pm CET
 
 ### Topics
-TBA
+* Data Management and Governance, Best Practices
+* DAMA Body of Knowledge (DAMA-BOK) and DAMA Data Architecture
+* Data Governance and Data Management
+* Data Management Maturity frameworks
 
 ### Materials
 TBA
@@ -20,13 +25,18 @@ TBA
 Tuesday, February 23, 2021: 15:00-18:00pm CET
 
 ### Topics
-TBA
+* RDM in Europe: Initiatives and projects
+* Open Science, Open Data, Open Access, European Open Data Pilot
+* FAIR Data Principles
+* Responsible Data Use (citation, copyright, data restrictions) 
+* Data Management Plan
+* Data Stewardship, Competences and demand
 
 ### Materials
 TBA
 
 ## Course Materials
-All lecture and supplementary materials will be shared via a shared folder on Google Drive. 
+All lecture and supplementary materials will be shared via a shared folder on [Google Drive](https://drive.google.com/drive/folders/1Hjevyvnm8we2IgtieLMtU3WtD2KvPaMH). 
 
 ## Logistics
 
