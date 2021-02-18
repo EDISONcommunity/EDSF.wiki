@@ -7,7 +7,8 @@ Tuesday, February 16, 2021: 15:00-18:00pm CET
 * European policy on Data Governance, Data Protection, GDPR
 
 ### Materials
-TBA
+* [Zoom](https://surfdrive.surf.nl/files/index.php/s/lRGca7eeizWQR1p) recording divided into three parts (raw, not edited): Download and play in MediaPlayer or other MP4 player
+* [Practice](https://drive.google.com/drive/folders/1zIDMKDZGZqy1AST1I9zC6fbxAXxI6Pge?usp=sharing) and [lecture](https://drive.google.com/drive/folders/1Hjevyvnm8we2IgtieLMtU3WtD2KvPaMH?usp=sharing) material on Google Drive 
 
 ## Tutorial 2: Data Management and Governance, DAMA Architecture, Organisational roles
 Thursday, February 18, 2021: 15:00-18:00pm CET
