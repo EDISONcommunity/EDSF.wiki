@@ -36,6 +36,7 @@ Tuesday, February 23, 2021: 15:00-18:00pm CET
 
 ### Materials
 * [Zoom](https://surfdrive.surf.nl/files/index.php/s/lRGca7eeizWQR1p) recording divided into two parts (raw, not edited): Download and play in MediaPlayer or other MP4 player
+* [Practice](https://drive.google.com/drive/folders/1zIDMKDZGZqy1AST1I9zC6fbxAXxI6Pge?usp=sharing) and [lecture](https://drive.google.com/drive/folders/1Hjevyvnm8we2IgtieLMtU3WtD2KvPaMH?usp=sharing) material on Google Drive 
 
 
 ## Course Materials
