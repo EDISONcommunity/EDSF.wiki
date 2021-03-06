@@ -1,6 +1,9 @@
+# MATES ED2MIT 2021 "Big Data Infrastructure Technologies for Data Analytics
+
 ## Tutorial 1: Big Data Technologies: Introduction, Reference Architecture, Big Data algorithms. Cloud based Big Data storage services
 
 Thursday, January 20, 2021: 15:00-18:00pm CET
+
 ### Topics
 
 * Course introduction: MATES project, Industry 4.0 and digitalisation, Digital and data competences and skills 
