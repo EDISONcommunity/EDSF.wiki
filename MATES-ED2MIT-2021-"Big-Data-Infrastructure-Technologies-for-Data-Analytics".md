@@ -1,4 +1,4 @@
-# MATES ED2MIT 2021 "Big Data Infrastructure Technologies for Data Analytics
+# MATES ED2MIT Training "Big Data Infrastructure Technologies for Data Analytics
 
 ## Tutorial 1: Big Data Technologies: Introduction, Reference Architecture, Big Data algorithms. Cloud based Big Data storage services
 
