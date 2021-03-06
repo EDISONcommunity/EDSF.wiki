@@ -1,11 +1,13 @@
 # MATES ED2MIT Webinar "Introduction to Big Data and Data Management for Maritime Industry" 
 
 ## Day 1 topics
+
 * Course introduction: MATES project, Industry 4.0 and digitalisation, Digital and data competences and skills 
 * Introduction into Big Data concepts, architecture and technologies, Use cases
 * Discussion: Digitalisation aspects in your organisations
 
 Day 1 zoom recording (raw, not edited): Download and play in MediaPlayer or other MP4 player 
+
 * [Introduction](https://1drv.ms/v/s!AhcyhbGduoC5hKcvbw41G7i_lTpx0Q?e=R2uF5y)
 * [Tutorial 01](https://1drv.ms/v/s!AhcyhbGduoC5hKcw-sZyaIHDW_Dqsw?e=oCrfik)
 
