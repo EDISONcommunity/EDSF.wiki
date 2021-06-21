@@ -3,6 +3,7 @@
 ## Tutorial 1: Research Methods in Data Science
 
 Self-study course
+
 ### Topics
 
 * Research methods: Importance for Data Science
@@ -20,6 +21,7 @@ Self-study course
 ## Tutorial 2: Statistical Data Analysis Basics: Data Structures, Statistical Characteristics
 
 Self study course
+
 ### Topics 
 
 * Types of data
@@ -39,6 +41,7 @@ Self study course
 ## Tutorial 3: Data Preparation and Processing
 
 Self study course 
+
 ### Topics
 
 * Data Preprocessing: An Overview
@@ -57,6 +60,7 @@ Self study course
 ## Tutorial 4: Data Analysis Principles and Techniques Exploratory Data Analysis 
 
 Self-study course 
+
 ### Topics 
 
 * General aspects of Data Analysis
@@ -69,6 +73,7 @@ Self-study course
 
 
 ### Materials
+
 * [Lecture](https://drive.google.com/file/d/1PviJvD-UGCBV-ZYM3RTS5pBy8VY5kk5-/view?usp=sharing) material on Google Drive 
 
 ## Course Materials
