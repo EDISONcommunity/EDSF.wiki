@@ -39,11 +39,9 @@ The EDSF Release 3 is available from the EDSF project root as current working ve
 
 List of EDISON related publications is available here http://www.uazone.org/demch/academic/papers-edu.html
 
-# Further development and Call for contribution 
+# Call for contribution EDSF Release 4 (EDSF2021)
 
-The EDSF Release 3 was discussed and comments and contributions reviewed during the EDSF Release 3 Design workshop that took place on 18-19 July 2018 at the University of Amsterdam (see [workshop page](https://github.com/EDISONcommunity/EDSF/wiki/(1)-EDSF-Release-3-Design-Workshop-18-19-July-2018-(UvA)) for details).
-
-The workshop has identified and recommended to create a new EDSF document on EDSF Use cases and Guidelines document. This document will be included as Part 5 in the EDSF Release 4 (2020).
+The EDSF Release 3 Design workshop in 2018 identified and recommended to create a new EDSF document on EDSF Use cases and Guidelines. This document will be included as Part 5 in the EDSF Release 4 (2021).
 
 EDSF community is calling for contribution to the next EDSF Release 4 (2021). Revision and contribution will be multi-stage with continuous integration:
 
