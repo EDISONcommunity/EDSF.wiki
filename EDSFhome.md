@@ -45,13 +45,13 @@ The EDSF Release 3 was discussed and comments and contributions reviewed during 
 
 The workshop has identified and recommended to create a new EDSF document on EDSF Use cases and Guidelines document. This document will be included as Part 5 in the EDSF Release 4 (2020).
 
-EDSF community is called for contribution to the next EDSF Release 4 (2020). Deadline for contribution will be multi-stage with continuous integration:
+EDSF community is calling for contribution to the next EDSF Release 4 (2021). Revision and contribution will be multi-stage with continuous integration:
 
-30 September 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in December 2019
+30 November 2019 (first set of use cases, API specification) with target date for producing Part 5 first draft in December 2021
 
-EDSF Release 4 Design workshop - 19 November 2019 (UvA, Amsterdam)
+Possibility and feasibility of organising the EDSF Release 4 Design workshop in November - December 2021 (UvA, Amsterdam) will be investigated.
 
-Target time for publication EDSF Release 4 – January-February 2020
+Target time for publication EDSF Release 4 – January-February 2021
 
 
 ## Submitting comments:
