@@ -18,7 +18,7 @@ Part 3 - Data Science Model Curriculum (MC-DS)
 
 Part 4 - Data Science Professional Profiles (DSPP)
 
-Part 5 - EDSF Use Cases and Guidelines (EDSF-UCG) 
+Part 5 - EDSF Use Cases and Applications (EDSF-UCA) 
 
 EDSF is published under CC BY Open Source License: Free use for any purposes with correctly attributed origin and developers.  
 
@@ -48,7 +48,7 @@ List of EDISON related publications is available here http://www.uazone.org/demc
 
 The EDSF community and current maintainer University of Amsterdam is calling for expression of interests to continue EDSF maintenance and possible future development. 
 
-After partial support in the framework of two EU projects FAIRsFAIR and MATES, we are looking for our opportunities for funding and support.
+After partial support in the framework of two EU projects FAIRsFAIR and MATES, we are looking for new opportunities for funding and support.
 
 ## Submitting comments:
 
